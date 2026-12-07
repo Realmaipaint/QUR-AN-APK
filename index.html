@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1B8A22">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Alƙur'ani">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<title>Alƙur'ani</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Amiri+Quran&family=Amiri:wght@400;700&display=swap">
+</head>
+<body>
+
+<div id="splash">
+  <div class="sp-fx" aria-hidden="true">
+    <svg class="sp-star s1" viewBox="-100 -100 200 200"><g fill="none" stroke="currentColor" stroke-width="1.2"><rect x="-62" y="-62" width="124" height="124"/><rect x="-62" y="-62" width="124" height="124" transform="rotate(45)"/><circle r="44"/><circle r="86" stroke-dasharray="2 6"/></g></svg>
+    <svg class="sp-star s2" viewBox="-100 -100 200 200"><g fill="none" stroke="currentColor" stroke-width="1"><rect x="-62" y="-62" width="124" height="124"/><rect x="-62" y="-62" width="124" height="124" transform="rotate(45)"/><circle r="70"/></g></svg>
+    <div class="sp-dust"></div>
+  </div>
+  <div class="sp-mark" aria-hidden="true">
+    <div class="sp-glow"></div><div class="sp-pulse"></div><div class="sp-pulse p2"></div>
+    <svg class="sp-logo" viewBox="0 0 160 160" width="190" height="190">
+      <g class="lg-orbit" fill="#C69B2C"><circle class="orb-d" style="animation-delay:1.10s" cx="172.0" cy="80.0" r="2.6"/><circle class="orb-d" style="animation-delay:1.16s" cx="159.7" cy="126.0" r="1.8"/><circle class="orb-d" style="animation-delay:1.22s" cx="126.0" cy="159.7" r="1.8"/><circle class="orb-d" style="animation-delay:1.28s" cx="80.0" cy="172.0" r="2.6"/><circle class="orb-d" style="animation-delay:1.34s" cx="34.0" cy="159.7" r="1.8"/><circle class="orb-d" style="animation-delay:1.40s" cx="0.3" cy="126.0" r="1.8"/><circle class="orb-d" style="animation-delay:1.46s" cx="-12.0" cy="80.0" r="2.6"/><circle class="orb-d" style="animation-delay:1.52s" cx="0.3" cy="34.0" r="1.8"/><circle class="orb-d" style="animation-delay:1.58s" cx="34.0" cy="0.3" r="1.8"/><circle class="orb-d" style="animation-delay:1.64s" cx="80.0" cy="-12.0" r="2.6"/><circle class="orb-d" style="animation-delay:1.70s" cx="126.0" cy="0.3" r="1.8"/><circle class="orb-d" style="animation-delay:1.76s" cx="159.7" cy="34.0" r="1.8"/></g>
+      <image class="lg-disc" href="logo.svg" x="6" y="6" width="148" height="148"/>
+      <g transform="translate(146 22)"><path class="spark sk1" d="M0-8L2.4-2.4 8 0 2.4 2.4 0 8-2.4 2.4-8 0-2.4-2.4Z" fill="#C69B2C"/></g>
+      <g transform="translate(14 124)"><path class="spark sk2" d="M0-6L1.8-1.8 6 0 1.8 1.8 0 6-1.8 1.8-6 0-1.8-1.8Z" fill="#C69B2C"/></g>
+      <g transform="translate(138 138)"><path class="spark sk3" d="M0-5L1.5-1.5 5 0 1.5 1.5 0 5-1.5 1.5-5 0-1.5-1.5Z" fill="#1B8A22"/></g>
+    </svg>
+  </div>
+  <h1 class="sp-name" aria-label="Al-Qur'an">Al-Qur'an</h1>
+  <p id="sp-msg">Preparing…</p>
+  <div class="bar"><i id="sp-bar"></i></div>
+  <button id="sp-retry" class="btn" hidden data-i18n="Sake gwadawa">Try again</button>
+</div>
+
+<main id="views">
+  <section id="v-home" class="view" hidden></section>
+  <section id="v-index" class="view" hidden></section>
+  <section id="v-qibla" class="view" hidden></section>
+  <section id="v-more" class="view" hidden></section>
+</main>
+
+<div id="dlbar" hidden></div>
+<div id="mini" hidden></div>
+<nav id="nav" aria-label="Main menu" data-i18n-aria="Babban menu"></nav>
+
+<div id="reader" class="overlay" hidden>
+  <header class="rd-top">
+    <button id="rd-back" class="ib" aria-label="Back" data-i18n-aria="Koma baya"></button>
+    <div id="rd-title" class="rd-title" lang="ar" dir="rtl"></div>
+    <button id="rd-hifz" class="ib" aria-label="Memorization mode" data-i18n-aria="Yanayin haddace"></button>
+    <button id="rd-cfg" class="ib" aria-label="Reading settings" data-i18n-aria="Saitunan karatu"></button>
+  </header>
+  <div id="rd-info" class="rd-info"></div>
+  <div id="rd-body" class="rd-body">
+    <div id="page" class="page" dir="rtl" lang="ar"></div>
+    <div class="pager">
+      <button id="pg-next" class="pb" aria-label="Next page" data-i18n-aria="Shafi na gaba"></button>
+      <button id="pg-jump" class="pn">1 / 604</button>
+      <button id="pg-prev" class="pb" aria-label="Previous page" data-i18n-aria="Shafi na baya"></button>
+    </div>
+  </div>
+  <div id="pbar" class="pbar"></div>
+</div>
+
+<div id="sub" class="overlay" hidden></div>
+<div id="sheet-bg" hidden></div>
+<div id="sheet" hidden></div>
+<div id="toast" role="status"></div>
+
+<script src="lib.js"></script>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

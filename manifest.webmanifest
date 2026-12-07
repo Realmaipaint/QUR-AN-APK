@@ -1,0 +1,19 @@
+{
+  "name": "Alƙur'ani Mai Girma",
+  "short_name": "Alƙur'ani",
+  "description": "The complete Qur'an with audio from 10 reciters, Qibla and prayer times, all offline.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1B8A22",
+  "theme_color": "#1B8A22",
+  "categories": ["education", "lifestyle"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
